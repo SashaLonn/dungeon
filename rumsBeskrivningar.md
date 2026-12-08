@@ -1,0 +1,109 @@
+# Rumsbeskrivningar – Dragon Treasure del 1
+
+-
+
+## Rum 1 – Utanför slottet (start)
+
+**Dörrar:** ö → rum 2
+
+> Du står utanför slottet i Stockholm. Det är en vanlig höstdag: regnigt, grått
+> och mörkt. Du vill komma in i slottet eftersom du har hört att det finns en
+> skattkista i ett av rummen. Men vägen dit kan vara farligare än morgonrusningen
+> i tunnelbanan. Vågar du träffa alla som bor i slottet?
+
+---
+
+## Rum 2 – Trapphallen
+
+**Dörrar:** n → rum 4, s → rum 3, ö → rum 5, v → rum 1
+
+> Du kliver in i en storslagen hall. En dammig kristallkrona hänger från det höga
+> taket och dina steg ekar över marmorgolvet. Porträtt av gamla kungligheter
+> följer dig med blicken.
+> Åt öster reser sig en bred dubbeltrappa med ett utsmyckat räcke. En lyxig och
+> något sliten röd matta försvinner upp i mörkret. I den norra väggen finns en
+> smal sidodörr av mörkt trä. En liknande dörr leder söderut, där ett svagt ljus
+> sipprar genom springan och du tycker att du känner en svag doft av korv.
+> Bakom dig, åt väster, står slottets entré fortfarande öppen.
+
+---
+
+## Rum 3 – Kungens korvrum
+
+**Dörrar:** n → rum 2
+
+> Du kommer in i ett rum där du ser en person med en korv med bröd-hatt bakom en
+> grilldisk. Personen vänder sig om och du ser att det är ingen mindre än
+> Carl XVI Gustaf, kung över hela Sveriges rike, som står där.
+> – Ers Majestät! utbrister du.
+> – Ja, svarar han. I mitt rike får alla äta så många korv med bröd som de vill.
+> Här, ta en och gå vidare och utforska slottet.
+> Du tackar så mycket.
+
+---
+
+## Rum 4 – Drakes rum
+
+**Dörrar:** s → rum 2, ö → rum 5, n → rum 7 (låst)
+
+> Du kliver in i ett rum som är en kontrast mot det man vanligtvis ser på
+> Kungliga slottet. Väggarna är täckta av guldskivor, rosa neonljus lyser över en
+> gigantisk sammetssoffa och ur högtalarna strömmar melankolisk hiphop.
+> Mitt i rummet står Drake, klädd i svart skinnjacka. Han betraktar dig med ett
+> snett, gåtfullt leende, som om han redan vet hur ditt äventyr kommer att sluta.
+> – Letar du efter draken? frågar han.
+> – Ja! svarar du.
+> – Bro, jag heter Drake. Inte draken. Men jag vet var han håller till.
+> Han pekar mot dörren i norr.
+> – Där inne. Men var försiktig. Han har betydligt sämre temperament än mina ex.
+
+---
+
+## Rum 5 – Korridoren i östra flygeln
+
+**Dörrar:** v → rum 2, n → rum 4, ö → rum 6
+
+> Du kliver ut i en lång korridor i slottets östra flygel. Höga fönster släpper
+> in ett blekt dagsljus som faller över välpolerade rustningar.
+> Åt öster står en tung dubbeldörr med järnbeslag. Ovanför den sitter en skylt
+> med texten "Livrustkammaren". I den norra väggen öppnar sig en smal passage
+> till en liten spiraltrappa. Därifrån skymtar du blinkande ljus i skrikiga
+> färger och hör hög musik.
+
+---
+
+## Rum 6 – Livrustkammaren
+
+**Dörrar:** v → rum 5
+
+> Nu hittar du äntligen ett rum som ser normalt ut för ett slott:
+> Livrustkammaren. Du går runt bland gamla kläder, vagnar och vapen. Allt ser så
+> elegant och vackert ut. Du undrar om kungarna förr också bjöd på korv. Sedan
+> ser du kläder som man får prova. Du tar på dig en gammal dräkt, och i fickan
+> hittar du en nyckel som du bestämmer dig för att behålla.
+
+---
+
+## Rum 7 – Skattkammaren
+
+**Dörrar:** _(ej nåbar i del 1)_
+
+> _(skriv beskrivningen här – den behövs först i del 2)_
+
+---
+
+## Ändringar jämfört med dina originaltexter
+
+- Alla rader om vilka dörrar man kan gå genom är borttagna, till exempel
+  "Du kan gå österut [ö] …", "Om ja, tryck öst. Annars, tryck väst.",
+  "För att göra det trycker du norr." och "Den enda utgången är västerut".
+- **Drakes repliker:** i originalet pekade han mot dörren i öster och sa "följ
+  korridoren och gå söderut", men korridoren har ingen dörr söderut. Nu pekar
+  han mot den låsta dörren i norr, där skattkammaren finns. Ändra tillbaka om
+  du har en annan plan för del 2.
+- Språkfel rättade: "svagt doft" → "svag doft", "ett blek" → "ett blekt",
+  "textex" → "texten", "Livrustskammaren" → "Livrustkammaren", ett dubbelt
+  mellanslag och kommatecknet i "höstig dag ,regnigt".
+- Några små omformuleringar för flytets skull: "skriker du till" →
+  "utbrister du", "du tror kunna känna" → "du tycker att du känner",
+  "slottsboende" → "alla som bor i slottet", "spelas" → "strömmar".
