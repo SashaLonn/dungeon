@@ -1,5 +1,3 @@
-# dungeon
-
 # Dragon Treasure – Del 1
 
 D0019N Programutveckling med Java, Luleå tekniska universitet
@@ -28,6 +26,14 @@ Kommandon i spelet:
 | `ö` | gå österut |
 | `v` | gå västerut |
 
+### Svenska tecken
+
+Spelet använder svenska tecken (å, ä, ö). Kör det i en terminal med UTF-8.
+I Windows kan du skriva `chcp 65001` i terminalen innan du startar spelet.
+
+Om bokstaven **ö** inte fungerar i din terminal kan du skriva **o** i stället
+för att gå österut.
+
 ## Karta
 
 | Nr | Rum | Dörrar |
@@ -48,9 +54,9 @@ Klasserna följer klassdiagrammet i uppgiften (figur 2).
 | Klass | Attribut | Metoder |
 |---|---|---|
 | `DragonTreasure` | – | `+ setupGame(): void`<br>`+ endGame(): void` |
-| `Dungeon` | `- currentRoom: Room`<br>`- welcomeMessage: String` | `+ playGame(): void` |
+| `Dungeon` | `- currentRoom: Room`<br>`- welcomeMessage: String`<br>`- player: Player` *(tillägg)*<br>`- rooms: ArrayList<Room>` *(tillägg)* | `+ playGame(): void` |
 | `Room` | `- roomDesc: String` | `+ doNarrative(): void` |
-| `Door` | `- position: char`<br>`- locked: boolean` | `+ isLocked(): boolean` |
+| `Door` | `- position: char`<br>`- locked: boolean`<br>`- nextRoom: Room` *(tillägg)* | `+ isLocked(): boolean` |
 | `Player` | `- name: String` | – |
 
 ### Samband mellan klasserna
@@ -77,10 +83,40 @@ _(Getters, setters och konstruktorer visas inte i tabellen, men finns i alla kla
 4. **Dörrlistan skrivs ut från dörrarna.** Rummens beskrivningar innehåller bara
    berättelsen. Vilka dörrar som finns skrivs ut av `doNarrative()` utifrån
    rummets `Door`-objekt.
-5. **Hur en dörr vet vart den leder.** _(ÖPPEN – bestäms senare)_
-6. **Hur spelet slutar i del 1.** _(ÖPPEN – bestäms senare)_
-7. **Fel inmatning.** _(ÖPPEN – vad händer om spelaren skriver något annat än
-   n/s/ö/v, eller en riktning där det inte finns någon dörr?)_
+5. **Hur en dörr vet vart den leder.** Klassen `Door` har fått ett extra fält,
+   `nextRoom` av typen `Room`, som pekar direkt på rummet bakom dörren. Vi valde
+   en referens till `Room` i stället för ett index eller ett rumsnamn, eftersom
+   kompilatorn då kontrollerar att dörren leder till ett riktigt rum och
+   `Dungeon` kan byta rum utan att leta i listan.
+6. **En dörr per håll.** En passage mellan två rum består av två `Door`-objekt,
+   ett i varje rum. Till exempel har trapphallen en dörr åt öster till
+   korridoren, och korridoren en dörr åt väster tillbaka till trapphallen.
+   Det följer klassdiagrammet, där varje dörr tillhör exakt ett rum.
+7. **Spelarens namn kan inte ändras.** `Player` har en getter men ingen setter
+   för namnet, eftersom namnet inte ändras under spelet.
+8. **Dungeon håller spelaren och rummen.** Klassdiagrammet visar sambanden
+   Dungeon–Player och Dungeon–Room som linjer. I koden blir de fälten `player`
+   och `rooms` i `Dungeon`. Både spelaren och rumslistan skapas i `setupGame()`
+   och skickas in via konstruktorn.
+9. **Startrummet skickas in.** `setupGame()` bestämmer var spelet börjar genom
+   att skicka in startrummet (utanför slottet) som `currentRoom` i konstruktorn.
+   Ordningen i rumslistan spelar därför ingen roll.
+10. **Hur spelet slutar.** Spelet slutar när spelaren lämnar slottet genom att
+    gå västerut från rummet utanför slottet. Den dörren har `nextRoom` satt
+    till `null`, vilket betyder att den leder ut ur spelet. Skattkammaren är
+    låst i del 1 och kan därför inte nås. Att nå skattkammaren blir det andra
+    sättet att avsluta spelet i del 2.
+11. **Fel inmatning.** Om spelaren skriver något annat än n, s, ö eller v, eller
+    bara trycker [Enter], skrivs ett meddelande ut och spelaren får försöka igen.
+    Om spelaren väljer en riktning där det inte finns någon dörr får hen veta
+    det och stannar i samma rum.
+12. **Reservbokstav för öster.** Bokstaven ö läses inte in korrekt i alla
+    terminaler (till exempel med standardinställningen i Windows PowerShell blir
+    den ett frågetecken). Utskrift och inläsning har olika teckenkodning i
+    Windows-konsolen, så ö kan visas rätt på skärmen men ändå inte gå att skriva.
+    Därför godtar spelet både "ö" och "o" för öster. "o" görs om till "ö" direkt
+    efter inläsningen, så resten av programmet hanterar bara "ö". Dörrtexten
+    visar `[ö/o]` så att spelaren ser alternativet.
 
 ## Planerat för del 2
 
