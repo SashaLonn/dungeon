@@ -15,7 +15,7 @@ public class DragonTreasure {
         Scanner scanner = new Scanner(System.in);
         System.out.println(GameTexts.ASK_NAME);
         String name = scanner.nextLine();
-
+        
       
         Player player = new Player(name);
         Room outside = new Room(GameTexts.OUTSIDE_CASTLE);
@@ -23,22 +23,20 @@ public class DragonTreasure {
         ArrayList<Room> rooms = new ArrayList<>();
         rooms.add(outside);
         rooms.add(trapphallen);
+
+        // lägga till dörrar till rum 
+         outside.addDoor(new Door(false,'o',trapphallen));
+         outside.addDoor(new Door(false,'v',null));
+         trapphallen.addDoor(new Door(false,'v',outside));
         
 
         Dungeon dungeon = new Dungeon(GameTexts.GAME_TITLE, outside,player,rooms);
+        dungeon.clearScreen();
         dungeon.playGame();
 
       
 
-        /*  
-     1. Skriv ut välkomsttext och ...
-        2. Skapa spelaren med ...
-        3. Skapa alla ...
-        4. Lägg dem i ...
-        5. Skapa dörrarna och ...
-        6. Skapa ... och ge den ...
-        7. Starta ...
-        */
+      
         
     }
 
