@@ -27,9 +27,9 @@ public class Dungeon {
         while (running) {
 
             currentRoom.doNarrative();
-            String input1 = scanner.nextLine();
-            System.out.println(input1);
-            String input = input1.strip().toLowerCase();
+            String user_input = scanner.nextLine();
+           // System.out.println(input1);
+            String input = user_input.strip().toLowerCase();
 
             if (input.isEmpty() ||input.length()!=1 || "nsov".indexOf(input) < 0) {
                 System.out.println("Felaktigt kommando...");
@@ -49,9 +49,7 @@ public class Dungeon {
                 }
 
             }
-
         }
-
     }
 
     public void clearScreen() {

@@ -39,7 +39,7 @@ public class Room {
             }
 
             if (locked) {
-                System.out.printf("Du ser en låst dörr %s [%c]%n", name, pos);
+                System.out.printf("Du ser en låst %s [%c]%n", name, pos);
             } else {
                 System.out.printf("Du kan gå %s [%c]%n", name, pos);
             }
