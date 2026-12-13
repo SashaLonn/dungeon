@@ -3,28 +3,31 @@ package sasha_test;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+// Startpunkt för spelet: skapar världen och spelaren
 public class DragonTreasure {
+    // Skapar ett spelobjekt och sätter upp spelet
     public static void main(String[] args) {
         DragonTreasure game = new DragonTreasure();
         game.setupGame();
      
     }
-
+   // Förbereder spelet: frågar efter namn och bygger kartan
    public void setupGame() {
-        // Spellogiken
+        // Läser in spelarens namn från tangentbordet
         Scanner scanner = new Scanner(System.in);
         System.out.println(GameTexts.ASK_NAME);
         String name = scanner.nextLine();
         
-      
-        Player player = new Player(name);
+        // Skapar spelaren med namnet som skrivs in
+        Player player = new Player(name); 
+        // Varje rum får sin text från GameText
         Room outside = new Room(GameTexts.OUTSIDE_CASTLE);
         Room trapphallen = new Room(GameTexts.STAIR_HALL);
         Room korvrum = new Room(GameTexts.KING_ROOM);
         Room drakesRum = new Room(GameTexts.DRAKE_ROOM);
         Room korridoren = new Room(GameTexts.CORRIDOR);
         Room livrustkammaren = new Room(GameTexts.ARMOURY);
-
+        // Samlar rummen så att Dungeon kan använda dem
         ArrayList<Room> rooms = new ArrayList<>();
         rooms.add(outside);
         rooms.add(trapphallen);
@@ -34,8 +37,9 @@ public class DragonTreasure {
         rooms.add(livrustkammaren);
 
 
-        // lägga till dörrar till rum 
+        // Kopplar ihop rummen med dörrar enligt kartan i README
          outside.addDoor(new Door(false,'o',trapphallen));
+         // Dörren väster ut från Utanför slottet avslutar spelet
          outside.addDoor(new Door(false,'v',null));
          trapphallen.addDoor(new Door(false,'v',outside));
          trapphallen.addDoor(new Door(false, 's', korvrum));
@@ -48,9 +52,9 @@ public class DragonTreasure {
          korridoren.addDoor(new Door(false, 'n', drakesRum));
          korridoren.addDoor(new Door(false, 'o', livrustkammaren));
          livrustkammaren.addDoor(new Door(false, 'v', korridoren));
-
+        //Skapar spelet med titel, startrum, spelare och alla rum
         Dungeon dungeon = new Dungeon(GameTexts.GAME_TITLE, outside,player,rooms);
-        dungeon.clearScreen();
+        dungeon.clearScreen(); // Tömmer konsolen innan spelet börjar
         dungeon.playGame();
 
       
@@ -60,7 +64,7 @@ public class DragonTreasure {
     }
 
     public void endGame() {
-        // End game logic here
+        // Avslutar spelet (används inte ännu)
         System.out.println("endGame() method called");
     }
     
