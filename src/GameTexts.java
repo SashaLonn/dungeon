@@ -1,5 +1,4 @@
-package sasha_test;
-
+package src;
 /**
  * Samlar alla texter i spelet Dragon Treasure: välkomsttexter och rumsbeskrivningar.
  * Varje text är en konstant (public static final) och används som

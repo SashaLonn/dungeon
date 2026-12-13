@@ -15,7 +15,16 @@ och inga föremål.
 
 ## Så kör du spelet
 
-_(fyll i: vilken klass som har `main`, hur man kompilerar och kör)_
+Kräver Java 21 eller senare.
+Stå i projektmappen (dungeon) och skriv i terminalen:
+
+``` 
+javac sasha_test/*.java
+java sasha_test.DragonTreasure
+
+```
+Alternativt: öppna DragonTreasure.java i IntelliJ/VS Code och tryck Run.
+Styr med n, s, o eller v och tryck Enter.
 
 Kommandon i spelet:
 
@@ -23,7 +32,7 @@ Kommandon i spelet:
 |---|---|
 | `n` | gå norrut |
 | `s` | gå söderut |
-| `ö` | gå österut |
+| `o` | gå österut |
 | `v` | gå västerut |
 
 ### Svenska tecken
