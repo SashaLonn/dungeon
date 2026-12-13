@@ -29,7 +29,7 @@ public class Dungeon {
             // Läser in spelarens val och gör om till små bokstäver
             String user_input = scanner.nextLine();
           
-            String input = user_input.strip().toLowerCase();
+            String input = user_input.strip().toLowerCase().replace('ö', 'o');
             // Kollar att spelaren skrev en av bokstäverna n, s, o eller v
             if (input.isEmpty() ||input.length()!=1 || !"nsov".contains(input)) {
                 DragonTreasure.clearScreen();
