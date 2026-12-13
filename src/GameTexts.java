@@ -35,7 +35,7 @@ public class GameTexts {
             Du står utanför slottet i Stockholm. Det är en vanlig höstdag: regnigt, grått
             och mörkt. Du vill komma in i slottet eftersom du har hört att det finns en
             skattkista i ett av rummen. Men vägen dit kan vara farligare än morgonrusningen
-            i tunnelbanan. Vågar du träffa alla som bor i slottet?""";
+            i tunnelbanan. Vågar du träffa alla som bor i slottet, gå österut?""";
 
     /** Rum 2: trapphallen. */
     public static final String STAIR_HALL = """
@@ -53,9 +53,9 @@ public class GameTexts {
             Du kommer in i ett rum där du ser en person med en korv med bröd-hatt bakom en
             grilldisk. Personen vänder sig om och du ser att det är ingen mindre än
             Carl XVI Gustaf, kung över hela Sveriges rike, som står där.
-            – Ers Majestät! utbrister du.
-            – Ja, svarar han. I mitt rike får alla äta så många korv med bröd som de vill.
-            Här, ta en och gå vidare och utforska slottet.
+            "Ers Majestät!" utbrister du.
+            "Ja", svarar han. "I mitt rike får alla äta så många korv med bröd som de vill.
+            Här, ta en och gå vidare och utforska slottet."
             Du tackar så mycket.""";
 
     /** Rum 4: Drakes rum. */
@@ -65,11 +65,11 @@ public class GameTexts {
             gigantisk sammetssoffa och ur högtalarna strömmar melankolisk hiphop.
             Mitt i rummet står Drake, klädd i svart skinnjacka. Han betraktar dig med ett
             snett, gåtfullt leende, som om han redan vet hur ditt äventyr kommer att sluta.
-            – Letar du efter draken? frågar han.
-            – Ja! svarar du.
-            – Bro, jag heter Drake. Inte draken. Men jag vet var han håller till.
+            "Letar du efter draken?" frågar han.
+            "Ja!" svarar du.
+             "Bro, jag heter Drake. Inte draken. Men jag vet var han håller till."
             Han pekar mot dörren i norr.
-            – Där inne. Men var försiktig. Han har betydligt sämre temperament än mina ex.""";
+            "Där inne. Men var försiktig. Han har betydligt sämre temperament än mina ex.""";
 
     /** Rum 5: korridoren i östra flygeln. */
     public static final String CORRIDOR = """

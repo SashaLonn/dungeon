@@ -4,9 +4,9 @@ import java.util.Scanner;
 //  Dangeon klass som låter spelaren gå mellan rummen
 public class Dungeon {
 
-    private String welcomeMessage; // Välkomsttext som visas när spelet startar
+    private final String welcomeMessage; // Välkomsttext som visas när spelet startar
     private Room currentRoom; // Rummet spelaren befinner sig i just nu
-    private Player player; // Spelaren
+    private final Player player; // Spelaren
     private ArrayList<Room> rooms; // Alla rummen i slottet
     // Dungeon konstruktor, skapar spelet med välkomsttext, startrum, spelare och rum
     public Dungeon(String welcomeMessage, Room currentRoom, Player player, ArrayList<Room> rooms) {
@@ -28,11 +28,12 @@ public class Dungeon {
             currentRoom.doNarrative();
             // Läser in spelarens val och gör om till små bokstäver
             String user_input = scanner.nextLine();
-            System.out.println(user_input);
+          
             String input = user_input.strip().toLowerCase();
             // Kollar att spelaren skrev en av bokstäverna n, s, o eller v
-            if (input.isEmpty() ||input.length()!=1 || "nsov".indexOf(input) < 0) {
-                System.out.println("Felaktigt kommando...");
+            if (input.isEmpty() ||input.length()!=1 || !"nsov".contains(input)) {
+                DragonTreasure.clearScreen();
+                System.out.printf("Felaktigt kommando [%s], prova igen!%n%n",input);
 
             } else { // Kollar i tur och ordning: finns dörren, är den låst, leder den ut?
                 char direction = input.charAt(0);

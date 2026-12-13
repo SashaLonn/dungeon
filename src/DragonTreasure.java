@@ -72,7 +72,7 @@ public class DragonTreasure {
     }
 
         // Rensar konsol 
-    public void clearScreen() {
+    public static void clearScreen() {
         System.out.print("\033[H\033[2J\033[3J");
         System.out.flush(); // Skickar specialkoder som rensar terminalfönster
 
