@@ -45,7 +45,6 @@ Vi valde att använda 'o' i stället för 'ö', eftersom 'ö' orsakar problem vi
 
 
 ## Karta
-Skriver du	Blir det
 ![Karta](bilder/karta.jpg)
 
 | Nr | Rum | Dörrar |
