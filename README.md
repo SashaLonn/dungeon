@@ -127,3 +127,10 @@ _(Getters, setters och konstruktorer visas inte i tabellen, men finns i alla kla
 - Spelaren ger korven från kungen till Drake, som då släpper vidare spelaren
   till skattkammaren.
 - Skattkammaren öppnas med nyckeln från Livrustkammaren.
+
+## AI-användning
+
+Vi har använt AI-verktyg som stöd, främst för att
+förklara begrepp och felmeddelanden, hjälpa till med git-kommandon och granska koden.
+All kod är skriven och testad av gruppen, och alla i gruppen kan
+förklara hur den fungerar.
