@@ -2,10 +2,11 @@
 
 D0019N Programutveckling med Java, Luleå tekniska universitet
 
-Grupp 8: Grupp 8
-Amada Effio
-Ramiro Grondona
-Oleksandra Soloviova
+**Grupp 8**
+
+- Amada Effio
+- Ramiro Grondona
+- Oleksandra Soloviova
 
 
 ## Om spelet
@@ -23,12 +24,12 @@ Kräver Java 21 eller senare.
 Stå i projektmappen (dungeon) och skriv i terminalen:
 
 ``` 
-javac sasha_test/*.java
-java sasha_test.DragonTreasure
+javac src/*.java
+java src.DragonTreasure
 
 ```
 Alternativt: öppna DragonTreasure.java i IntelliJ/VS Code och tryck Run.
-Styr med n, s, o eller v och tryck Enter.
+Styr med n, s, ö/o eller v och tryck Enter.
 
 Kommandon i spelet:
 
@@ -36,12 +37,8 @@ Kommandon i spelet:
 |---|---|
 | `n` | gå norrut |
 | `s` | gå söderut |
-| `o` | gå österut |
+| `ö` eller `o`| gå österut |
 | `v` | gå västerut |
-
-### Svenska tecken 'ö'
-
-Vi valde att använda 'o' i stället för 'ö', eftersom 'ö' orsakar problem vid inläsning.
 
 
 ## Karta
@@ -49,10 +46,10 @@ Vi valde att använda 'o' i stället för 'ö', eftersom 'ö' orsakar problem vi
 
 | Nr | Rum | Dörrar |
 |---|---|---|
-| 1 | Utanför slottet (start) | ö → 2 |
+| 1 | Utanför slottet (start) | ö → 2,  v → avsluta spelet|
 | 2 | Trapphallen | n → 4, s → 3, ö → 5, v → 1 |
 | 3 | Kungens korvrum | n → 2 |
-| 4 | Drakes rum | s → 2, ö → 5, n → 7 (låst) |
+| 4 | Drakes rum | s → 2, ö → 5, n → 7 (del 2) |
 | 5 | Korridoren, östra flygeln | v → 2, n → 4, ö → 6 |
 | 6 | Livrustkammaren | v → 5 |
 | 7 | Skattkammaren | _(ej nåbar i del 1)_ |
@@ -119,17 +116,11 @@ _(Getters, setters och konstruktorer visas inte i tabellen, men finns i alla kla
     till `null`, vilket betyder att den leder ut ur spelet. Skattkammaren är
     låst i del 1 och kan därför inte nås. Att nå skattkammaren blir det andra
     sättet att avsluta spelet i del 2.
-11. **Fel inmatning.** Om spelaren skriver något annat än n, s, ö eller v, eller
+11. **Fel inmatning.** Om spelaren skriver något annat än n, s, ö, o eller v, eller
     bara trycker [Enter], skrivs ett meddelande ut och spelaren får försöka igen.
     Om spelaren väljer en riktning där det inte finns någon dörr får hen veta
     det och stannar i samma rum.
-12. **Reservbokstav för öster.** Bokstaven ö läses inte in korrekt i alla
-    terminaler (till exempel med standardinställningen i Windows PowerShell blir
-    den ett frågetecken). Utskrift och inläsning har olika teckenkodning i
-    Windows-konsolen, så ö kan visas rätt på skärmen men ändå inte gå att skriva.
-    Därför godtar spelet både "ö" och "o" för öster. "o" görs om till "ö" direkt
-    efter inläsningen, så resten av programmet hanterar bara "ö". Dörrtexten
-    visar `[ö/o]` så att spelaren ser alternativet.
+12. **Reservbokstav för öster.** Eftersom vissa terminaler har problem med att läsa in svenska tecken accepterar spelet både ö och o för österut. Bokstaven "o" omvandlas till "ö" direkt efter läsningen. Dörrtexten visar [ö].
 
 ## Planerat för del 2
 

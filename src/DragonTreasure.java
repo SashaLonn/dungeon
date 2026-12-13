@@ -43,19 +43,19 @@ public class DragonTreasure {
         rooms.add(livrustkammaren);
 
         // Kopplar ihop rummen med dörrar enligt kartan i README
-        outside.addDoor(new Door(false, 'o', trapphallen));
+        outside.addDoor(new Door(false, 'ö', trapphallen));
         // Dörren väster ut från Utanför slottet avslutar spelet
         outside.addDoor(new Door(false, 'v', null));
         trapphallen.addDoor(new Door(false, 'v', outside));
         trapphallen.addDoor(new Door(false, 's', korvrum));
         trapphallen.addDoor(new Door(false, 'n', drakesRum));
-        trapphallen.addDoor(new Door(false, 'o', korridoren));
+        trapphallen.addDoor(new Door(false, 'ö', korridoren));
         drakesRum.addDoor(new Door(false, 's', trapphallen));
-        drakesRum.addDoor(new Door(false, 'o', korridoren));
+        drakesRum.addDoor(new Door(false, 'ö', korridoren));
         korvrum.addDoor(new Door(false, 'n', trapphallen));
         korridoren.addDoor(new Door(false, 'v', trapphallen));
         korridoren.addDoor(new Door(false, 'n', drakesRum));
-        korridoren.addDoor(new Door(false, 'o', livrustkammaren));
+        korridoren.addDoor(new Door(false, 'ö', livrustkammaren));
         livrustkammaren.addDoor(new Door(false, 'v', korridoren));
         //Skapar spelet med titel, startrum, spelare och alla rum
         Dungeon dungeon = new Dungeon(GameTexts.GAME_TITLE, outside, player, rooms);

@@ -24,7 +24,7 @@ public class Room {
             String name = "";
             // Översätter bokstaven till ett ord
             switch (pos) {
-                case 'o':
+                case 'ö':
                     name = "österut";
                     break;
                 case 'v':

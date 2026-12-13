@@ -2,7 +2,7 @@ package src;
 
 public class Door {
     private boolean locked; //true om dörren är låst
-    private char    position; // Väderstreck där dörren sitter: n, s, o eller v
+    private char    position; // Väderstreck där dörren sitter: n, s, ö eller v
     private Room    nextRoom; // rummet som dörren leder till
 
 
