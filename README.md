@@ -2,7 +2,11 @@
 
 D0019N Programutveckling med Java, Luleå tekniska universitet
 
-**Grupp:** 
+Grupp 8: Grupp 8
+Amada Effio
+Ramiro Grondona
+Oleksandra Soloviova
+
 
 ## Om spelet
 
@@ -35,15 +39,14 @@ Kommandon i spelet:
 | `o` | gå österut |
 | `v` | gå västerut |
 
-### Svenska tecken
+### Svenska tecken 'ö'
 
-Spelet använder svenska tecken (å, ä, ö). Kör det i en terminal med UTF-8.
-I Windows kan du skriva `chcp 65001` i terminalen innan du startar spelet.
+Vi valde att använda 'o' i stället för 'ö', eftersom 'ö' orsakar problem vid inläsning.
 
-Om bokstaven **ö** inte fungerar i din terminal kan du skriva **o** i stället
-för att gå österut.
 
 ## Karta
+Skriver du	Blir det
+![Karta](bilder/karta.jpg)
 
 | Nr | Rum | Dörrar |
 |---|---|---|
@@ -56,6 +59,7 @@ för att gå österut.
 | 7 | Skattkammaren | _(ej nåbar i del 1)_ |
 
 ## Klasser
+
 
 Klasserna följer klassdiagrammet i uppgiften (figur 2).
 `-` betyder privat, `+` betyder publik.
@@ -70,6 +74,7 @@ Klasserna följer klassdiagrammet i uppgiften (figur 2).
 
 ### Samband mellan klasserna
 
+![Aktivitetsdiagram](bilder/aktivitetsdiagram.png)
 | Från | Till | Antal | Typ |
 |---|---|---|---|
 | `DragonTreasure` | `Dungeon` | 1 – 1 | association |
