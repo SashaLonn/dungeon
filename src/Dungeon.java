@@ -53,5 +53,13 @@ public class Dungeon {
             }
         }
     }
+    // Returnerar rummet spelaren är i just nu
+    public Room getCurrentRoom() {
+        return currentRoom; 
+    }
 
+    // Flyttar spelaren till ett annat rum
+    public void setCurrentRoom(Room currentRoom) {
+        this.currentRoom = currentRoom;
+    }
 }

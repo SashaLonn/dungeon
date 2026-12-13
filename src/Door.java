@@ -24,7 +24,10 @@ public class Door {
     public Room getNextRoom() {
         return nextRoom;
     }
-
+    // Låser eller låser upp dörren
+    public void setLocked(boolean locked) {
+        this.locked = locked;
+    }
    
 
 }
