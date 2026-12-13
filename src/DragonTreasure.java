@@ -19,7 +19,7 @@ public class DragonTreasure {
         String name;
         Scanner scanner = new Scanner(System.in);
         do {
-
+            clearScreen();
             System.out.println(GameTexts.ASK_NAME);
             name = scanner.nextLine();
         } while (name.isBlank());
@@ -59,9 +59,9 @@ public class DragonTreasure {
         livrustkammaren.addDoor(new Door(false, 'v', korridoren));
         //Skapar spelet med titel, startrum, spelare och alla rum
         Dungeon dungeon = new Dungeon(GameTexts.GAME_TITLE, outside, player, rooms);
-        dungeon.clearScreen(); // Tömmer konsolen innan spelet börjar
-        scanner.close();
+        clearScreen(); // Tömmer konsolen innan spelet börjar
         dungeon.playGame();
+        scanner.close();
 
 
     }
@@ -70,5 +70,13 @@ public class DragonTreasure {
         // Avslutar spelet (används inte ännu)
         System.out.println("endGame() method called");
     }
+
+        // Rensar konsol 
+    public void clearScreen() {
+        System.out.print("\033[H\033[2J\033[3J");
+        System.out.flush(); // Skickar specialkoder som rensar terminalfönster
+
+    }
+
 
 }

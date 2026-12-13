@@ -52,11 +52,5 @@ public class Dungeon {
             }
         }
     }
-    // Rensar konsol 
-    public void clearScreen() {
-        System.out.print("\033[H\033[2J\033[3J");
-        System.out.flush(); // Skickar specialkoder som rensar terminalfönster
-
-    }
 
 }
