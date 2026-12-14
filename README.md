@@ -18,6 +18,11 @@ de som bor där.
 Del 1 handlar bara om navigering och beskrivningar av rum. Det finns inga strider
 och inga föremål.
 
+## Svenska tecken 'ö'
+
+För att gå österut kan man skriva 'ö' eller 'o'. 'o' fungerar alltid.
+För att kunna använda 'ö' kör du kommandot `chcp 65001` i Windows-terminalen innan du startar spelet, så att terminalen använder UTF-8.
+
 ## Så kör du spelet
 
 Kräver Java 21 eller senare.
